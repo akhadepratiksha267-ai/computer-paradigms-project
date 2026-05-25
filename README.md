@@ -1,2 +1,2 @@
 # computer-paradigms-project
-i am a cllege student interested in coding 
+i am a college student interested in coding 
